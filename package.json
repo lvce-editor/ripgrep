@@ -25,7 +25,7 @@
     "@vscode/ripgrep": "1.18.0"
   },
   "devDependencies": {
-    "@lvce-editor/eslint-config": "^19.1.0",
+    "@lvce-editor/eslint-config": "^19.4.0",
     "@types/jest": "^30.0.0",
     "@types/node": "^25.9.3",
     "eslint": "10.12.0",
@@ -35,6 +35,7 @@
     "typescript": "^6.0.3"
   },
   "prettier": {
+    "printWidth": 150,
     "semi": false,
     "singleQuote": true
   },
